@@ -5,10 +5,7 @@
 
 ## Sample Code
 
-`void`
-
-`
-func (tx *Transaction) Sign(privKey ecdsa.PrivateKey, prevTXs map[string]Transaction) {
+`func (tx *Transaction) Sign(privKey ecdsa.PrivateKey, prevTXs map[string]Transaction) {
     if tx.IsCoinbase() {
         return
     }
